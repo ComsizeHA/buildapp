@@ -1,0 +1,86 @@
+<h2>アプリ全体構成</h2>
+<p class="subtitle">4つのメイン画面 + ボトムナビゲーション</p>
+
+<div class="section">
+  <div class="mockup">
+    <div class="mockup-header">📱 画面構成（モバイルファースト）</div>
+    <div class="mockup-body" style="padding:0">
+
+      <!-- Bottom Nav Mock -->
+      <div style="background:#1e1e2e;border-radius:12px;overflow:hidden;max-width:380px;margin:0 auto;font-family:sans-serif;">
+
+        <!-- Screen area -->
+        <div style="min-height:520px;background:#f8f9fa;padding:16px;position:relative;">
+
+          <!-- Tab 1: Today -->
+          <div style="background:white;border-radius:12px;padding:16px;box-shadow:0 2px 8px rgba(0,0,0,0.08);margin-bottom:12px;">
+            <div style="font-weight:700;font-size:16px;color:#1a1a2e;margin-bottom:4px;">🏃 今日のメニュー</div>
+            <div style="font-size:12px;color:#666;margin-bottom:12px;">月曜日 — 上半身トレーニング / 自宅 / 中強度</div>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div style="background:#e8f5e9;border-radius:8px;padding:10px 12px;font-size:13px;color:#2e7d32;">✅ プッシュアップ 3セット × 15回 <span style="float:right;font-size:11px;color:#888;">完了</span></div>
+              <div style="background:#fff3e0;border-radius:8px;padding:10px 12px;font-size:13px;color:#e65100;border:2px solid #ff9800;">🔥 スクワット 3セット × 20回 <span style="float:right;font-size:11px;color:#ff9800;">実行中</span></div>
+              <div style="background:#f5f5f5;border-radius:8px;padding:10px 12px;font-size:13px;color:#aaa;">プランク 60秒 × 3</div>
+              <div style="background:#f5f5f5;border-radius:8px;padding:10px 12px;font-size:13px;color:#aaa;">マウンテンクライマー 30秒</div>
+            </div>
+            <div style="margin-top:12px;text-align:right;font-size:12px;color:#666;">推定消費: <strong>120 kcal</strong> / 約25分</div>
+          </div>
+
+          <!-- Streak Banner -->
+          <div style="background:linear-gradient(135deg,#ff6b35,#f7c59f);border-radius:12px;padding:12px 16px;color:white;display:flex;justify-content:space-between;align-items:center;">
+            <div>
+              <div style="font-size:11px;opacity:0.9;">現在のストリーク</div>
+              <div style="font-size:24px;font-weight:800;">🔥 5日連続</div>
+            </div>
+            <div style="text-align:right;">
+              <div style="font-size:11px;opacity:0.9;">今週の達成率</div>
+              <div style="font-size:20px;font-weight:700;">4/5日</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Navigation -->
+        <div style="background:#1e1e2e;padding:12px 0 8px;display:flex;justify-content:space-around;border-top:1px solid #333;">
+          <div style="text-align:center;color:#ff6b35;">
+            <div style="font-size:20px;">🏃</div>
+            <div style="font-size:10px;color:#ff6b35;font-weight:600;">今日</div>
+          </div>
+          <div style="text-align:center;color:#888;">
+            <div style="font-size:20px;">📅</div>
+            <div style="font-size:10px;">カレンダー</div>
+          </div>
+          <div style="text-align:center;color:#888;">
+            <div style="font-size:20px;">📋</div>
+            <div style="font-size:10px;">メニュー</div>
+          </div>
+          <div style="text-align:center;color:#888;">
+            <div style="font-size:20px;">🏆</div>
+            <div style="font-size:10px;">実績</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>4つのメイン画面</h3>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px;">
+    <div style="background:#fff;border:2px solid #ff6b35;border-radius:10px;padding:14px;">
+      <div style="font-size:20px;margin-bottom:6px;">🏃 今日</div>
+      <div style="font-size:12px;color:#555;">今日のメニュー実行<br>ストリーク・完了ボタン</div>
+    </div>
+    <div style="background:#fff;border:1px solid #ddd;border-radius:10px;padding:14px;">
+      <div style="font-size:20px;margin-bottom:6px;">📅 カレンダー</div>
+      <div style="font-size:12px;color:#555;">月間達成カレンダー<br>日付タップで詳細</div>
+    </div>
+    <div style="background:#fff;border:1px solid #ddd;border-radius:10px;padding:14px;">
+      <div style="font-size:20px;margin-bottom:6px;">📋 メニュー管理</div>
+      <div style="font-size:12px;color:#555;">週間メニュー編集<br>プリセット・強度設定</div>
+    </div>
+    <div style="background:#fff;border:1px solid #ddd;border-radius:10px;padding:14px;">
+      <div style="font-size:20px;margin-bottom:6px;">🏆 実績</div>
+      <div style="font-size:12px;color:#555;">バッジ・週次サマリー<br>モチベーション管理</div>
+    </div>
+  </div>
+</div>

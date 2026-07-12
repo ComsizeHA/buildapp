@@ -1,0 +1,195 @@
+<h2>実績・サマリー画面 — 詳細デザイン</h2>
+<p class="subtitle">バッジ・ストリーク・週次振り返り・三日坊主対策</p>
+
+<div class="split">
+  <!-- Left: Achievements & badges -->
+  <div class="mockup">
+    <div class="mockup-header">実績・バッジ一覧</div>
+    <div class="mockup-body" style="padding:0;background:#f0f2f5;">
+      <div style="max-width:380px;margin:0 auto;font-family:sans-serif;">
+
+        <!-- Streak hero -->
+        <div style="background:linear-gradient(135deg,#1a1a2e,#16213e);padding:20px 16px;text-align:center;">
+          <div style="font-size:42px;margin-bottom:4px;">🔥</div>
+          <div style="font-size:28px;font-weight:800;color:white;">5日連続達成中</div>
+          <div style="font-size:13px;color:#aaa;margin-top:4px;">最長記録: 12日 🏅</div>
+          <!-- Mini streak calendar -->
+          <div style="display:flex;justify-content:center;gap:6px;margin-top:14px;">
+            <div style="width:28px;height:28px;border-radius:6px;background:#ff6b35;display:flex;align-items:center;justify-content:center;font-size:10px;color:white;font-weight:600;">月</div>
+            <div style="width:28px;height:28px;border-radius:6px;background:#ff6b35;display:flex;align-items:center;justify-content:center;font-size:10px;color:white;font-weight:600;">火</div>
+            <div style="width:28px;height:28px;border-radius:6px;background:#f59e0b;display:flex;align-items:center;justify-content:center;font-size:10px;color:white;font-weight:600;">水</div>
+            <div style="width:28px;height:28px;border-radius:6px;background:#ff6b35;display:flex;align-items:center;justify-content:center;font-size:10px;color:white;font-weight:600;">木</div>
+            <div style="width:28px;height:28px;border-radius:6px;background:#ff6b35;display:flex;align-items:center;justify-content:center;font-size:10px;color:white;font-weight:600;">金</div>
+            <div style="width:28px;height:28px;border-radius:6px;background:#ff6b35;display:flex;align-items:center;justify-content:center;font-size:10px;color:white;font-weight:600;">土</div>
+            <div style="width:28px;height:28px;border-radius:6px;background:#2a2a4e;border:1px dashed #444;display:flex;align-items:center;justify-content:center;font-size:10px;color:#666;">日</div>
+          </div>
+        </div>
+
+        <!-- Stats row -->
+        <div style="background:white;padding:14px 16px;border-bottom:1px solid #eee;display:flex;justify-content:space-around;text-align:center;">
+          <div><div style="font-size:20px;font-weight:800;color:#ff6b35;">47</div><div style="font-size:10px;color:#888;">総達成日</div></div>
+          <div style="border-left:1px solid #eee;"></div>
+          <div><div style="font-size:20px;font-weight:800;color:#1a1a2e;">5,640</div><div style="font-size:10px;color:#888;">総消費kcal</div></div>
+          <div style="border-left:1px solid #eee;"></div>
+          <div><div style="font-size:20px;font-weight:800;color:#4caf50;">78%</div><div style="font-size:10px;color:#888;">今月達成率</div></div>
+        </div>
+
+        <!-- Badges -->
+        <div style="padding:14px 16px;">
+          <div style="font-weight:700;font-size:14px;color:#1a1a2e;margin-bottom:12px;">獲得バッジ</div>
+          <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;">
+            <div style="text-align:center;">
+              <div style="font-size:32px;">🔥</div>
+              <div style="font-size:9px;color:#ff6b35;font-weight:600;margin-top:2px;">3日連続</div>
+            </div>
+            <div style="text-align:center;">
+              <div style="font-size:32px;">⚡</div>
+              <div style="font-size:9px;color:#ff6b35;font-weight:600;margin-top:2px;">7日連続</div>
+            </div>
+            <div style="text-align:center;">
+              <div style="font-size:32px;">🏆</div>
+              <div style="font-size:9px;color:#ff6b35;font-weight:600;margin-top:2px;">30日達成</div>
+            </div>
+            <div style="text-align:center;">
+              <div style="font-size:32px;">💪</div>
+              <div style="font-size:9px;color:#ff6b35;font-weight:600;margin-top:2px;">強度アップ</div>
+            </div>
+            <div style="text-align:center;opacity:0.3;">
+              <div style="font-size:32px;">🌟</div>
+              <div style="font-size:9px;color:#888;margin-top:2px;">14日連続</div>
+            </div>
+            <div style="text-align:center;opacity:0.3;">
+              <div style="font-size:32px;">🦅</div>
+              <div style="font-size:9px;color:#888;margin-top:2px;">早朝の鷹</div>
+            </div>
+            <div style="text-align:center;opacity:0.3;">
+              <div style="font-size:32px;">🔄</div>
+              <div style="font-size:9px;color:#888;margin-top:2px;">復活！</div>
+            </div>
+            <div style="text-align:center;opacity:0.3;">
+              <div style="font-size:32px;">💯</div>
+              <div style="font-size:9px;color:#888;margin-top:2px;">全種完了×10</div>
+            </div>
+          </div>
+          <div style="margin-top:10px;font-size:11px;color:#aaa;text-align:center;">灰色バッジはまだ未解放</div>
+        </div>
+
+        <!-- Forgiveness badge -->
+        <div style="margin:0 16px 16px;background:#fff8f5;border:1px solid #ffccbc;border-radius:10px;padding:12px 14px;display:flex;gap:10px;align-items:center;">
+          <div style="font-size:24px;">🔄</div>
+          <div>
+            <div style="font-size:12px;font-weight:700;color:#ff6b35;">「復活！」バッジ</div>
+            <div style="font-size:11px;color:#888;">3日以上休んでも再開したら獲得<br>サボっても戻ってきた自分を称える</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Right: Weekly summary -->
+  <div class="mockup">
+    <div class="mockup-header">週次サマリー（月曜更新）</div>
+    <div class="mockup-body" style="padding:0;background:#f0f2f5;">
+      <div style="max-width:380px;margin:0 auto;font-family:sans-serif;">
+
+        <div style="background:white;padding:14px 16px;border-bottom:1px solid #eee;">
+          <div style="font-size:11px;color:#888;">7月7日（月）〜 7月13日（日）</div>
+          <div style="font-weight:700;font-size:16px;color:#1a1a2e;">先週の振り返り</div>
+        </div>
+
+        <!-- Weekly bar chart -->
+        <div style="background:white;padding:16px;border-bottom:1px solid #eee;">
+          <div style="font-size:12px;color:#888;margin-bottom:10px;">達成状況</div>
+          <div style="display:flex;align-items:flex-end;gap:6px;height:80px;">
+            <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;">
+              <div style="flex:1;width:100%;background:#ff6b35;border-radius:4px 4px 0 0;min-height:60px;"></div>
+              <div style="font-size:9px;color:#888;">月</div>
+            </div>
+            <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;">
+              <div style="flex:1;width:100%;background:#ff6b35;border-radius:4px 4px 0 0;min-height:60px;"></div>
+              <div style="font-size:9px;color:#888;">火</div>
+            </div>
+            <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;">
+              <div style="flex:1;width:100%;background:#f59e0b;border-radius:4px 4px 0 0;min-height:35px;"></div>
+              <div style="font-size:9px;color:#888;">水</div>
+            </div>
+            <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;">
+              <div style="flex:1;width:100%;background:#e0e0e0;border-radius:4px 4px 0 0;min-height:8px;"></div>
+              <div style="font-size:9px;color:#888;">木</div>
+            </div>
+            <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;">
+              <div style="flex:1;width:100%;background:#ff6b35;border-radius:4px 4px 0 0;min-height:60px;"></div>
+              <div style="font-size:9px;color:#888;">金</div>
+            </div>
+            <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;">
+              <div style="flex:1;width:100%;background:#ff6b35;border-radius:4px 4px 0 0;min-height:60px;"></div>
+              <div style="font-size:9px;color:#888;">土</div>
+            </div>
+            <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;">
+              <div style="flex:1;width:100%;background:#e0e0e0;border-radius:4px 4px 0 0;min-height:8px;"></div>
+              <div style="font-size:9px;color:#888;">日</div>
+            </div>
+          </div>
+          <div style="display:flex;gap:8px;margin-top:8px;font-size:10px;">
+            <span><span style="display:inline-block;width:8px;height:8px;background:#ff6b35;border-radius:2px;margin-right:3px;"></span>全完了</span>
+            <span><span style="display:inline-block;width:8px;height:8px;background:#f59e0b;border-radius:2px;margin-right:3px;"></span>一部完了</span>
+            <span><span style="display:inline-block;width:8px;height:8px;background:#e0e0e0;border-radius:2px;margin-right:3px;"></span>スキップ</span>
+          </div>
+        </div>
+
+        <!-- Summary stats -->
+        <div style="background:white;margin-top:8px;padding:14px 16px;border-bottom:1px solid #eee;">
+          <div style="font-size:12px;color:#888;margin-bottom:10px;">先週のまとめ</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+            <div style="background:#f8f9fa;border-radius:8px;padding:10px;text-align:center;">
+              <div style="font-size:18px;font-weight:800;color:#ff6b35;">5/7日</div>
+              <div style="font-size:10px;color:#888;">達成日数</div>
+            </div>
+            <div style="background:#f8f9fa;border-radius:8px;padding:10px;text-align:center;">
+              <div style="font-size:18px;font-weight:800;color:#1a1a2e;">620</div>
+              <div style="font-size:10px;color:#888;">消費kcal合計</div>
+            </div>
+            <div style="background:#f8f9fa;border-radius:8px;padding:10px;text-align:center;">
+              <div style="font-size:18px;font-weight:800;color:#4caf50;">71%</div>
+              <div style="font-size:10px;color:#888;">全種完了率</div>
+            </div>
+            <div style="background:#f8f9fa;border-radius:8px;padding:10px;text-align:center;">
+              <div style="font-size:18px;font-weight:800;color:#9c27b0;">+2日</div>
+              <div style="font-size:10px;color:#888;">前週比</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Motivational message -->
+        <div style="margin:10px 12px;background:linear-gradient(135deg,#ff6b35,#f7c59f);border-radius:12px;padding:14px 16px;color:white;">
+          <div style="font-size:13px;font-weight:700;margin-bottom:4px;">先週より2日多く達成！ 🎉</div>
+          <div style="font-size:12px;opacity:0.9;">木曜と日曜が休みでも、5日続けた自分を褒めよう。今週も無理せず続けよう 💪</div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>三日坊主対策まとめ</h3>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px;">
+    <div style="background:white;border-radius:10px;padding:12px;border-left:3px solid #ff6b35;">
+      <div style="font-size:12px;font-weight:700;color:#1a1a2e;margin-bottom:4px;">🔥 ストリーク表示</div>
+      <div style="font-size:11px;color:#666;">連続記録で継続モチベーション</div>
+    </div>
+    <div style="background:white;border-radius:10px;padding:12px;border-left:3px solid #4caf50;">
+      <div style="font-size:12px;font-weight:700;color:#1a1a2e;margin-bottom:4px;">🔄 復活バッジ</div>
+      <div style="font-size:11px;color:#666;">サボっても再開を称える</div>
+    </div>
+    <div style="background:white;border-radius:10px;padding:12px;border-left:3px solid #f59e0b;">
+      <div style="font-size:12px;font-weight:700;color:#1a1a2e;margin-bottom:4px;">🟡 一部完了も記録</div>
+      <div style="font-size:11px;color:#666;">「全部やらないと意味ない」を防ぐ</div>
+    </div>
+    <div style="background:white;border-radius:10px;padding:12px;border-left:3px solid #9c27b0;">
+      <div style="font-size:12px;font-weight:700;color:#1a1a2e;margin-bottom:4px;">📊 週次サマリー</div>
+      <div style="font-size:11px;color:#666;">前週比で小さな成長を可視化</div>
+    </div>
+  </div>
+</div>

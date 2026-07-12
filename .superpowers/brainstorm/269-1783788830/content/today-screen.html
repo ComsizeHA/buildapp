@@ -1,0 +1,155 @@
+<h2>「今日」画面 — 詳細デザイン</h2>
+<p class="subtitle">メニュー実行・完了ボタン・強度切り替え</p>
+
+<div class="split">
+  <!-- Left: Full screen mockup -->
+  <div class="mockup">
+    <div class="mockup-header">今日の画面（実行中）</div>
+    <div class="mockup-body" style="padding:0;background:#f0f2f5;">
+      <div style="max-width:380px;margin:0 auto;font-family:sans-serif;">
+
+        <!-- Header -->
+        <div style="background:white;padding:16px;border-bottom:1px solid #eee;display:flex;justify-content:space-between;align-items:center;">
+          <div>
+            <div style="font-size:12px;color:#888;">2026年7月12日（日）</div>
+            <div style="font-weight:700;font-size:18px;color:#1a1a2e;">上半身トレーニング</div>
+          </div>
+          <div style="text-align:right;">
+            <div style="font-size:10px;color:#888;">推定</div>
+            <div style="font-weight:700;font-size:14px;color:#ff6b35;">120 kcal / 25分</div>
+          </div>
+        </div>
+
+        <!-- Location & Intensity Toggles -->
+        <div style="background:white;padding:12px 16px;border-bottom:1px solid #eee;display:flex;gap:8px;">
+          <!-- Location -->
+          <div style="display:flex;background:#f0f2f5;border-radius:8px;padding:3px;flex:1;">
+            <div style="flex:1;text-align:center;background:#1a1a2e;color:white;border-radius:6px;padding:5px;font-size:12px;font-weight:600;">🏠 自宅</div>
+            <div style="flex:1;text-align:center;color:#888;padding:5px;font-size:12px;">🌳 屋外</div>
+          </div>
+          <!-- Intensity -->
+          <div style="display:flex;background:#f0f2f5;border-radius:8px;padding:3px;flex:1;">
+            <div style="flex:1;text-align:center;color:#888;padding:5px;font-size:12px;">弱</div>
+            <div style="flex:1;text-align:center;background:#ff6b35;color:white;border-radius:6px;padding:5px;font-size:12px;font-weight:600;">中</div>
+            <div style="flex:1;text-align:center;color:#888;padding:5px;font-size:12px;">強</div>
+          </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div style="background:white;padding:10px 16px;border-bottom:1px solid #eee;">
+          <div style="display:flex;justify-content:space-between;font-size:11px;color:#888;margin-bottom:4px;">
+            <span>進捗</span><span>1 / 4 完了</span>
+          </div>
+          <div style="background:#f0f2f5;border-radius:4px;height:6px;">
+            <div style="background:#ff6b35;width:25%;height:6px;border-radius:4px;"></div>
+          </div>
+        </div>
+
+        <!-- Exercise Items -->
+        <div style="padding:12px;display:flex;flex-direction:column;gap:8px;">
+
+          <!-- Completed item -->
+          <div style="background:#e8f5e9;border-radius:12px;padding:14px;display:flex;align-items:center;gap:12px;opacity:0.7;">
+            <div style="flex:1;">
+              <div style="font-weight:600;font-size:14px;color:#2e7d32;text-decoration:line-through;">プッシュアップ</div>
+              <div style="font-size:12px;color:#4caf50;">3セット × 15回 · 約30kcal</div>
+            </div>
+            <div style="background:#4caf50;color:white;border-radius:10px;padding:8px 16px;font-size:13px;font-weight:700;white-space:nowrap;">✓ 完了</div>
+          </div>
+
+          <!-- Active item -->
+          <div style="background:white;border-radius:12px;padding:14px;display:flex;align-items:center;gap:12px;box-shadow:0 3px 12px rgba(255,107,53,0.2);border:2px solid #ff6b35;">
+            <div style="flex:1;">
+              <div style="font-weight:700;font-size:15px;color:#1a1a2e;">スクワット</div>
+              <div style="font-size:12px;color:#888;">3セット × 20回 · 約35kcal</div>
+              <div style="margin-top:4px;">
+                <span style="font-size:10px;background:#fff3e0;color:#ff6b35;padding:2px 6px;border-radius:4px;">💪 強に切り替え可</span>
+              </div>
+            </div>
+            <div style="background:#ff6b35;color:white;border-radius:10px;padding:10px 14px;font-size:14px;font-weight:700;white-space:nowrap;cursor:pointer;">完了!</div>
+          </div>
+
+          <!-- Pending items -->
+          <div style="background:white;border-radius:12px;padding:14px;display:flex;align-items:center;gap:12px;">
+            <div style="flex:1;">
+              <div style="font-weight:600;font-size:14px;color:#555;">プランク</div>
+              <div style="font-size:12px;color:#aaa;">60秒 × 3セット · 約25kcal</div>
+            </div>
+            <div style="background:#f0f2f5;color:#aaa;border-radius:10px;padding:10px 14px;font-size:14px;font-weight:700;white-space:nowrap;">完了</div>
+          </div>
+
+          <div style="background:white;border-radius:12px;padding:14px;display:flex;align-items:center;gap:12px;">
+            <div style="flex:1;">
+              <div style="font-weight:600;font-size:14px;color:#555;">マウンテンクライマー</div>
+              <div style="font-size:12px;color:#aaa;">30秒 × 3セット · 約30kcal</div>
+            </div>
+            <div style="background:#f0f2f5;color:#aaa;border-radius:10px;padding:10px 14px;font-size:14px;font-weight:700;white-space:nowrap;">完了</div>
+          </div>
+
+        </div>
+
+        <!-- Streak footer -->
+        <div style="margin:0 12px 12px;background:linear-gradient(135deg,#1a1a2e,#16213e);border-radius:12px;padding:12px 16px;color:white;display:flex;justify-content:space-between;align-items:center;">
+          <div>🔥 <strong>5日</strong> 連続達成中</div>
+          <div style="font-size:12px;opacity:0.8;">今週 4/5日 完了</div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Right: All-completed state -->
+  <div class="mockup">
+    <div class="mockup-header">全完了時の演出</div>
+    <div class="mockup-body" style="background:#f0f2f5;padding:20px;">
+      <div style="max-width:320px;margin:0 auto;font-family:sans-serif;">
+
+        <!-- Celebration -->
+        <div style="text-align:center;padding:24px 16px;background:linear-gradient(135deg,#ff6b35,#f7c59f);border-radius:16px;color:white;margin-bottom:16px;">
+          <div style="font-size:48px;margin-bottom:8px;">🎉</div>
+          <div style="font-weight:800;font-size:20px;">今日のメニュー完了！</div>
+          <div style="font-size:13px;opacity:0.9;margin-top:4px;">消費カロリー: 120 kcal</div>
+          <div style="font-size:13px;opacity:0.9;">🔥 6日連続達成！</div>
+        </div>
+
+        <!-- All items greyed -->
+        <div style="display:flex;flex-direction:column;gap:6px;">
+          <div style="background:#e8f5e9;border-radius:10px;padding:12px;display:flex;justify-content:space-between;align-items:center;opacity:0.8;">
+            <span style="font-size:13px;color:#2e7d32;text-decoration:line-through;">プッシュアップ</span>
+            <span style="background:#4caf50;color:white;font-size:11px;padding:4px 10px;border-radius:6px;font-weight:700;">✓</span>
+          </div>
+          <div style="background:#e8f5e9;border-radius:10px;padding:12px;display:flex;justify-content:space-between;align-items:center;opacity:0.8;">
+            <span style="font-size:13px;color:#2e7d32;text-decoration:line-through;">スクワット</span>
+            <span style="background:#4caf50;color:white;font-size:11px;padding:4px 10px;border-radius:6px;font-weight:700;">✓</span>
+          </div>
+          <div style="background:#e8f5e9;border-radius:10px;padding:12px;display:flex;justify-content:space-between;align-items:center;opacity:0.8;">
+            <span style="font-size:13px;color:#2e7d32;text-decoration:line-through;">プランク</span>
+            <span style="background:#4caf50;color:white;font-size:11px;padding:4px 10px;border-radius:6px;font-weight:700;">✓</span>
+          </div>
+          <div style="background:#e8f5e9;border-radius:10px;padding:12px;display:flex;justify-content:space-between;align-items:center;opacity:0.8;">
+            <span style="font-size:13px;color:#2e7d32;text-decoration:line-through;">マウンテンクライマー</span>
+            <span style="background:#4caf50;color:white;font-size:11px;padding:4px 10px;border-radius:6px;font-weight:700;">✓</span>
+          </div>
+        </div>
+
+        <!-- Skip/Partial note (forgiveness design) -->
+        <div style="margin-top:12px;background:white;border-radius:10px;padding:12px;text-align:center;">
+          <div style="font-size:12px;color:#888;">できなかった日があっても大丈夫。</div>
+          <div style="font-size:12px;color:#888;">また明日から再スタートできます 💪</div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>設計ポイント</h3>
+  <ul style="font-size:13px;color:#555;line-height:1.8;margin-top:8px;">
+    <li>完了ボタンは <strong>チェックではなくタップボタン</strong> — 完了後は緑色に変化＋取り消し線</li>
+    <li>自宅/屋外・弱/中/強トグルで <strong>メニューがリアルタイム切り替え</strong></li>
+    <li>強度切り替えヒント（「強に切り替え可」）を各項目に表示</li>
+    <li>全完了時に <strong>お祝い演出</strong> でモチベーション維持</li>
+    <li>「サボっても大丈夫」メッセージで <strong>再開しやすい設計</strong></li>
+  </ul>
+</div>

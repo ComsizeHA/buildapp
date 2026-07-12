@@ -1,0 +1,184 @@
+<h2>カレンダー画面 — 詳細デザイン</h2>
+<p class="subtitle">達成日の可視化・日付タップで詳細確認</p>
+
+<div class="split">
+  <!-- Left: Calendar view -->
+  <div class="mockup">
+    <div class="mockup-header">カレンダー（月表示）</div>
+    <div class="mockup-body" style="padding:0;background:#f0f2f5;">
+      <div style="max-width:380px;margin:0 auto;font-family:sans-serif;">
+
+        <!-- Month header -->
+        <div style="background:white;padding:16px;border-bottom:1px solid #eee;display:flex;justify-content:space-between;align-items:center;">
+          <div style="font-size:18px;color:#888;">‹</div>
+          <div style="font-weight:700;font-size:18px;color:#1a1a2e;">2026年 7月</div>
+          <div style="font-size:18px;color:#888;">›</div>
+        </div>
+
+        <!-- Stats bar -->
+        <div style="background:white;padding:10px 16px;border-bottom:1px solid #eee;display:flex;justify-content:space-around;text-align:center;">
+          <div>
+            <div style="font-size:20px;font-weight:800;color:#ff6b35;">12</div>
+            <div style="font-size:10px;color:#888;">今月達成日</div>
+          </div>
+          <div style="border-left:1px solid #eee;"></div>
+          <div>
+            <div style="font-size:20px;font-weight:800;color:#1a1a2e;">🔥5</div>
+            <div style="font-size:10px;color:#888;">現在のストリーク</div>
+          </div>
+          <div style="border-left:1px solid #eee;"></div>
+          <div>
+            <div style="font-size:20px;font-weight:800;color:#4caf50;">80%</div>
+            <div style="font-size:10px;color:#888;">今月達成率</div>
+          </div>
+        </div>
+
+        <!-- Day labels -->
+        <div style="background:white;padding:8px 12px 4px;display:grid;grid-template-columns:repeat(7,1fr);text-align:center;">
+          <div style="font-size:11px;color:#e53935;font-weight:600;">日</div>
+          <div style="font-size:11px;color:#666;">月</div>
+          <div style="font-size:11px;color:#666;">火</div>
+          <div style="font-size:11px;color:#666;">水</div>
+          <div style="font-size:11px;color:#666;">木</div>
+          <div style="font-size:11px;color:#666;">金</div>
+          <div style="font-size:11px;color:#1565c0;">土</div>
+        </div>
+
+        <!-- Calendar grid -->
+        <div style="background:white;padding:4px 12px 16px;display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;">
+          <!-- Row 1 -->
+          <div style="padding:8px 4px;font-size:13px;color:#ccc;">28</div>
+          <div style="padding:8px 4px;font-size:13px;color:#ccc;">29</div>
+          <div style="padding:8px 4px;font-size:13px;color:#ccc;">30</div>
+          <div style="padding:6px 4px;font-size:13px;color:#fff;background:#ff6b35;border-radius:50%;width:30px;height:30px;display:flex;align-items:center;justify-content:center;margin:0 auto;">1</div>
+          <div style="padding:6px 4px;font-size:13px;color:#fff;background:#ff6b35;border-radius:50%;width:30px;height:30px;display:flex;align-items:center;justify-content:center;margin:0 auto;">2</div>
+          <div style="padding:6px 4px;font-size:13px;color:#aaa;background:#f5f5f5;border-radius:50%;width:30px;height:30px;display:flex;align-items:center;justify-content:center;margin:0 auto;border:1px dashed #ddd;">3</div>
+          <div style="padding:6px 4px;font-size:13px;color:#fff;background:#ff6b35;border-radius:50%;width:30px;height:30px;display:flex;align-items:center;justify-content:center;margin:0 auto;">4</div>
+          <!-- Row 2 -->
+          <div style="padding:6px 4px;font-size:13px;color:#fff;background:#ff6b35;border-radius:50%;width:30px;height:30px;display:flex;align-items:center;justify-content:center;margin:0 auto;">5</div>
+          <div style="padding:6px 4px;font-size:13px;color:#fff;background:#ff6b35;border-radius:50%;width:30px;height:30px;display:flex;align-items:center;justify-content:center;margin:0 auto;">6</div>
+          <div style="padding:6px 4px;font-size:13px;color:#aaa;background:#f5f5f5;border-radius:50%;width:30px;height:30px;display:flex;align-items:center;justify-content:center;margin:0 auto;border:1px dashed #ddd;">7</div>
+          <div style="padding:6px 4px;font-size:13px;color:#fff;background:#ff6b35;border-radius:50%;width:30px;height:30px;display:flex;align-items:center;justify-content:center;margin:0 auto;">8</div>
+          <div style="padding:6px 4px;font-size:13px;color:#fff;background:#ff6b35;border-radius:50%;width:30px;height:30px;display:flex;align-items:center;justify-content:center;margin:0 auto;">9</div>
+          <div style="padding:6px 4px;font-size:13px;color:#fff;background:#ff6b35;border-radius:50%;width:30px;height:30px;display:flex;align-items:center;justify-content:center;margin:0 auto;">10</div>
+          <div style="padding:6px 4px;font-size:13px;color:#fff;background:#ff6b35;border-radius:50%;width:30px;height:30px;display:flex;align-items:center;justify-content:center;margin:0 auto;">11</div>
+          <!-- Row 3: today + future -->
+          <div style="padding:6px 4px;font-size:13px;color:#fff;background:#1a1a2e;border-radius:50%;width:30px;height:30px;display:flex;align-items:center;justify-content:center;margin:0 auto;border:2px solid #ff6b35;">12</div>
+          <div style="padding:8px 4px;font-size:13px;color:#555;">13</div>
+          <div style="padding:8px 4px;font-size:13px;color:#555;">14</div>
+          <div style="padding:8px 4px;font-size:13px;color:#555;">15</div>
+          <div style="padding:8px 4px;font-size:13px;color:#555;">16</div>
+          <div style="padding:8px 4px;font-size:13px;color:#555;">17</div>
+          <div style="padding:8px 4px;font-size:13px;color:#555;">18</div>
+          <!-- Row 4 -->
+          <div style="padding:8px 4px;font-size:13px;color:#555;">19</div>
+          <div style="padding:8px 4px;font-size:13px;color:#555;">20</div>
+          <div style="padding:8px 4px;font-size:13px;color:#555;">21</div>
+          <div style="padding:8px 4px;font-size:13px;color:#555;">22</div>
+          <div style="padding:8px 4px;font-size:13px;color:#555;">23</div>
+          <div style="padding:8px 4px;font-size:13px;color:#555;">24</div>
+          <div style="padding:8px 4px;font-size:13px;color:#555;">25</div>
+          <!-- Row 5 -->
+          <div style="padding:8px 4px;font-size:13px;color:#555;">26</div>
+          <div style="padding:8px 4px;font-size:13px;color:#555;">27</div>
+          <div style="padding:8px 4px;font-size:13px;color:#555;">28</div>
+          <div style="padding:8px 4px;font-size:13px;color:#555;">29</div>
+          <div style="padding:8px 4px;font-size:13px;color:#555;">30</div>
+          <div style="padding:8px 4px;font-size:13px;color:#555;">31</div>
+          <div style="padding:8px 4px;font-size:13px;color:#ccc;">1</div>
+        </div>
+
+        <!-- Legend -->
+        <div style="background:white;padding:10px 16px;border-top:1px solid #eee;display:flex;gap:16px;font-size:11px;color:#666;">
+          <div><span style="display:inline-block;width:10px;height:10px;background:#ff6b35;border-radius:50%;margin-right:4px;"></span>達成</div>
+          <div><span style="display:inline-block;width:10px;height:10px;background:#f5f5f5;border:1px dashed #ddd;border-radius:50%;margin-right:4px;"></span>スキップ</div>
+          <div><span style="display:inline-block;width:10px;height:10px;background:#1a1a2e;border-radius:50%;margin-right:4px;"></span>今日</div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Right: Date detail sheet -->
+  <div class="mockup">
+    <div class="mockup-header">日付タップ → 詳細シート</div>
+    <div class="mockup-body" style="padding:0;background:#f0f2f5;">
+      <div style="max-width:380px;margin:0 auto;font-family:sans-serif;">
+
+        <!-- Sheet header -->
+        <div style="background:white;padding:16px;border-bottom:1px solid #eee;">
+          <div style="font-size:12px;color:#888;">2026年7月8日（水）</div>
+          <div style="font-weight:700;font-size:16px;color:#1a1a2e;">下半身トレーニング</div>
+          <div style="margin-top:4px;display:flex;gap:6px;">
+            <span style="background:#ff6b35;color:white;font-size:10px;padding:2px 8px;border-radius:4px;">完了 ✓</span>
+            <span style="background:#f0f2f5;color:#666;font-size:10px;padding:2px 8px;border-radius:4px;">🏠 自宅</span>
+            <span style="background:#f0f2f5;color:#666;font-size:10px;padding:2px 8px;border-radius:4px;">中強度</span>
+          </div>
+        </div>
+
+        <!-- Exercise results -->
+        <div style="padding:12px;display:flex;flex-direction:column;gap:8px;">
+          <div style="background:#e8f5e9;border-radius:10px;padding:12px;display:flex;justify-content:space-between;align-items:center;">
+            <div>
+              <div style="font-size:13px;font-weight:600;color:#2e7d32;text-decoration:line-through;">スクワット</div>
+              <div style="font-size:11px;color:#4caf50;">3セット × 20回</div>
+            </div>
+            <span style="background:#4caf50;color:white;font-size:12px;padding:6px 12px;border-radius:8px;font-weight:700;">✓</span>
+          </div>
+          <div style="background:#e8f5e9;border-radius:10px;padding:12px;display:flex;justify-content:space-between;align-items:center;">
+            <div>
+              <div style="font-size:13px;font-weight:600;color:#2e7d32;text-decoration:line-through;">ランジ</div>
+              <div style="font-size:11px;color:#4caf50;">各脚10回 × 3セット</div>
+            </div>
+            <span style="background:#4caf50;color:white;font-size:12px;padding:6px 12px;border-radius:8px;font-weight:700;">✓</span>
+          </div>
+          <div style="background:#e8f5e9;border-radius:10px;padding:12px;display:flex;justify-content:space-between;align-items:center;">
+            <div>
+              <div style="font-size:13px;font-weight:600;color:#2e7d32;text-decoration:line-through;">カーフレイズ</div>
+              <div style="font-size:11px;color:#4caf50;">20回 × 3セット</div>
+            </div>
+            <span style="background:#4caf50;color:white;font-size:12px;padding:6px 12px;border-radius:8px;font-weight:700;">✓</span>
+          </div>
+          <div style="background:#fff3e0;border-radius:10px;padding:12px;display:flex;justify-content:space-between;align-items:center;">
+            <div>
+              <div style="font-size:13px;font-weight:600;color:#e65100;">グルートブリッジ</div>
+              <div style="font-size:11px;color:#ff9800;">15回 × 3セット</div>
+            </div>
+            <span style="background:#f0f2f5;color:#aaa;font-size:12px;padding:6px 12px;border-radius:8px;font-weight:700;">未</span>
+          </div>
+        </div>
+
+        <!-- Summary -->
+        <div style="margin:0 12px 12px;background:white;border-radius:10px;padding:12px;display:flex;justify-content:space-around;text-align:center;">
+          <div>
+            <div style="font-size:16px;font-weight:700;color:#ff6b35;">110</div>
+            <div style="font-size:10px;color:#888;">kcal</div>
+          </div>
+          <div style="border-left:1px solid #eee;"></div>
+          <div>
+            <div style="font-size:16px;font-weight:700;color:#1a1a2e;">23分</div>
+            <div style="font-size:10px;color:#888;">所要時間</div>
+          </div>
+          <div style="border-left:1px solid #eee;"></div>
+          <div>
+            <div style="font-size:16px;font-weight:700;color:#4caf50;">3/4</div>
+            <div style="font-size:10px;color:#888;">完了率</div>
+          </div>
+        </div>
+
+        <div style="margin:0 12px 12px;text-align:center;font-size:12px;color:#aaa;">3/4種目完了でもカレンダーは「達成」扱い</div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>設計ポイント</h3>
+  <ul style="font-size:13px;color:#555;line-height:1.8;margin-top:8px;">
+    <li>オレンジ丸 = 達成日、破線丸 = スキップ日、濃紺 = 今日</li>
+    <li>月間達成日数・ストリーク・達成率を上部にサマリー表示</li>
+    <li>日付タップでボトムシートに詳細表示（過去の記録確認・修正可能）</li>
+    <li><strong>三日坊主対策：</strong> 3/4種目完了でも「達成」扱いにして挫折感を減らす（閾値は設定で変更可）</li>
+  </ul>
+</div>
